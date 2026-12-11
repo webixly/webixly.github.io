@@ -239,17 +239,17 @@ footer{font-size:13.5px;padding-top:40px}
     <div lang="fr">
       <p>Je suis étudiant en <b>2<sup>e</sup> année d'Électrotechnique à l'USTHB</b> et apprenti en <b>Télécommunications au sein de NAFTAL</b>. Ce qui me passionne, c'est de comprendre comment les systèmes communiquent, et de les rendre fiables et sûrs.</p>
       <p class="more-p">Pendant mon <b>stage de quatre mois en intégration des systèmes chez NAFTAL</b>, j'ai déployé l'application de gestion du parc informatique sur un serveur Windows, et je l'ai rendue accessible à tous les postes via le réseau local.</p>
-      <p class="more-p">En parallèle, je construis mes propres labs : réseaux d'entreprise sous Cisco, sécurisation de serveurs Linux et outils de détection en Python, tous publiés sur GitHub. Je travaille aussi en freelance sur des sites WordPress.</p>
+      <p class="more-p">En parallèle, je construis mes propres labs : automatisation de réseaux Cisco en Python, réseaux d'entreprise, sécurisation de serveurs Linux et outils de détection, tous publiés sur GitHub. Je travaille aussi en freelance sur des sites WordPress.</p>
     </div>
     <div lang="en">
       <p>I'm a <b>2nd-year Electrical Engineering student at USTHB</b> and a <b>Telecommunications apprentice at NAFTAL</b>. What drives me is understanding how systems talk to each other, and making them reliable and secure.</p>
       <p class="more-p">During my <b>four-month system-integration internship at NAFTAL</b>, I deployed the company's IT asset-management application on a Windows server and made it available to every workstation across the LAN.</p>
-      <p class="more-p">Alongside that, I build my own labs: Cisco enterprise networks, Linux server hardening and Python detection tools, all published on GitHub. I also work freelance on WordPress websites.</p>
+      <p class="more-p">Alongside that, I build my own labs: Cisco network automation in Python, enterprise networks, Linux server hardening and detection tools, all published on GitHub. I also work freelance on WordPress websites.</p>
     </div>
     <button class="tog" id="atog" type="button"><span lang="fr">Lire la suite</span><span lang="en">Read more</span> ↓</button>
     <div class="bento">
       <div class="cell c4 hl wide"><small><span lang="fr">Dernière expérience</span><span lang="en">Latest experience</span></small><div><b>NAFTAL</b><span lang="fr">Stage en intégration des systèmes · juin – sept. 2026</span><span lang="en">System integration internship · Jun – Sep 2026</span></div></div>
-      <div class="cell c2"><small>GitHub</small><div><b>14</b><span lang="fr">dépôts publics</span><span lang="en">public repos</span></div></div>
+      <div class="cell c2"><small>GitHub</small><div><b>17</b><span lang="fr">dépôts publics</span><span lang="en">public repos</span></div></div>
       <div class="cell c2"><small><span lang="fr">Études</span><span lang="en">Studies</span></small><div><b>USTHB</b><span lang="fr">Électrotechnique</span><span lang="en">Electrical Eng.</span></div></div>
       <div class="cell c2"><small><span lang="fr">Cybersécurité</span><span lang="en">Cybersecurity</span></small><div><b>180</b><span lang="fr">leçons ZedHacking</span><span lang="en">ZedHacking lessons</span></div></div>
       <div class="cell c2"><small><span lang="fr">Langues</span><span lang="en">Languages</span></small><div class="flags"><em>AR</em><em>FR B1</em><em>EN B2</em><em>DE B1</em></div></div>
@@ -332,6 +332,8 @@ footer{font-size:13.5px;padding-top:40px}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const bi=(fr,en)=>`<span lang="fr">${esc(fr)}</span><span lang="en">${esc(en)}</span>`;
 const P=[
+ ["netauto-toolkit","Automatisation réseau","Network automation","NetAuto Toolkit – automatisation Cisco","NetAuto Toolkit – Cisco automation","Outil en ligne de commande qui automatise un réseau Cisco : sauvegarde des configurations, déploiement de VLAN, liste blanche SSH sur les lignes VTY et audit de sécurité sur 10 règles avec score et rapport. État désiré en YAML, templates Jinja2, mode dry-run, connexions SSH en parallèle et tests en CI.","Command-line tool that automates a Cisco network: configuration backups, VLAN deployment, SSH whitelist on VTY lines and a 10-rule security audit with a score and report. Desired state in YAML, Jinja2 templates, dry-run mode, parallel SSH sessions and CI tests.",["Python","Netmiko","Jinja2","YAML","Ansible","CI"]],
+ ["naftal-badge","Outil interne","Internal tool","Générateur de badges NAFTAL","NAFTAL badge generator","Générateur hors ligne de badges CR80 : recto/verso, code-barres Code 128, registre consultable, impression sur PVC ou A4. Un seul fichier HTML.","Offline CR80 ID badge generator: front/back design, Code 128 barcode, searchable registry, PVC or A4 printing. Single HTML file.",["HTML","JavaScript","Code 128"]],
  ["enterprise-network-packet-tracer","Réseaux","Networking","Simulation d'un réseau d'entreprise","Enterprise network simulation","Réseau multi-départements sous Cisco Packet Tracer : VLAN, routage inter-VLAN et ACL pour contrôler le trafic entre départements.","Multi-department network in Cisco Packet Tracer: VLANs, inter-VLAN routing and ACLs controlling traffic between departments.",["Cisco IOS","VLAN","ACL"]],
  ["linux-server-hardening-lab","Systèmes","Systems","Sécurisation d'un serveur Linux","Linux server hardening","Ubuntu Server 24.04 : connexion SSH par clé ed25519, pare-feu UFW en refus par défaut, Fail2Ban contre la force brute. Documenté en anglais et en allemand.","Ubuntu Server 24.04: ed25519 SSH-key login, default-deny UFW firewall, Fail2Ban against brute force. Documented in English and German.",["Ubuntu","OpenSSH","UFW","Fail2Ban"]],
  ["naftal-app","Déploiement","Deployment","Gestion du parc NAFTAL – déploiement","NAFTAL asset management – deployment","Dump SQL, scripts Batch et guide d'installation complet sur serveur Windows en LAN : base de données, configuration, ports, IP fixe.","SQL dump, Batch scripts and a full installation guide for a Windows server on a LAN: database, configuration, ports, static IP.",["Windows","MySQL","NestJS","React"]],
@@ -355,7 +357,7 @@ const S=[
  ["Réseaux","Networking",["Cisco IOS","VLAN / Inter-VLAN","OSPF","ACL","NAT","DHCP","DNS","VPN","TCP/IP","Packet Tracer"]],
  ["Systèmes","Systems",["Linux (Ubuntu Server)","Windows Server","Active Directory","SSH","UFW","Fail2Ban"]],
  ["Sécurité","Security",["Wireshark","Nmap","Burp Suite","Metasploit","OWASP Top 10","Analyse de logs"]],
- ["Scripts & web","Scripting & web",["Python","Bash","Batch","MySQL","Git","WordPress","HTML/CSS"]]
+ ["Automatisation & web","Automation & web",["Python","Netmiko","Ansible","Jinja2","Bash","Git","MySQL","WordPress"]]
 ];
 document.getElementById('slist').innerHTML=S.map(s=>`<div class="cell"><h3>${bi(s[0],s[1])}</h3><div class="chips">${s[2].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
 
